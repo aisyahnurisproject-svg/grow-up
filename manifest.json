@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "GROW UP",
+  "short_name": "GROW UP",
+  "description": "Ruang pribadi untuk menangkap peluang belajar, mengelola pelatihan, dan menyimpan karya.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8F4FC",
+  "theme_color": "#F8F4FC",
+  "icons": [
+    { "src": "./ikon/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./ikon/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./ikon/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Tangkap peluang", "url": "./#/tangkap", "icons": [{ "src": "./ikon/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Hari Ini", "url": "./#/hari-ini", "icons": [{ "src": "./ikon/icon-192.png", "sizes": "192x192" }] }
+  ],
+  "share_target": { "action": "./", "method": "GET", "params": { "title": "bagi_judul", "text": "bagi_teks", "url": "bagi_url" } }
+}
